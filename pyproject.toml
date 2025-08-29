@@ -1,0 +1,32 @@
+[project]
+name = "leads_generation"
+version = "0.1.0"
+description = "Lead generation with multi-agent system"
+authors = [{ name = "Ayushi Saxena", email = "ayushisaxena22050@gmail.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.148.0,<1.0.0",
+    "googlemaps>=4.10.0",
+    "python-dotenv>=1.1.1",
+    "litellm>=1.35.6"
+]
+
+[project.scripts]
+run_crew = "leads_generation.main:run"
+train = "leads_generation.main:train"
+replay = "leads_generation.main:replay"
+test = "leads_generation.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+sources = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["leads_generation"]
+
+[tool.crewai]
+type = "crew"
+entry = "leads_generation/crew.py"

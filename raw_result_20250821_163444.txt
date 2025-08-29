@@ -1,0 +1,26 @@
+[
+    {
+        "business_name": "Maharaja Sawai Bhawani Singh School",
+        "pitch": "Hi Maharaja Sawai Bhawani Singh School Team,
+
+I came across your website (https://msbss.edu.in/) and was impressed with the emphasis you place on providing quality education to your students. As an education institution, having a strong online presence is crucial in today's digital age.
+
+I'd love to discuss how we can help you enhance your online visibility, drive more admissions, and showcase your school's unique strengths to a wider audience. Would you be open to a quick call to explore this further?
+
+Best,
+[Your Name]",
+        "cta": "Schedule a call to boost your online presence"
+    },
+    {
+        "business_name": "Maharaja Sawai Man Singh Vidyalaya",
+        "pitch": "Hi Maharaja Sawai Man Singh Vidyalaya Team,
+
+I was impressed by your school's rich history and commitment to providing a holistic education (https://msmsvidyalaya.edu.in/). In today's competitive education landscape, it's essential to have a strong online presence that accurately reflects your institution's values and mission.
+
+I'd love to discuss how we can help you improve your online visibility, increase engagement with your community, and drive more admissions. Would you be open to a quick call to explore this further?
+
+Best,
+[Your Name]",
+        "cta": "Schedule a call to enhance your online visibility"
+    }
+]
